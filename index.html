@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="sidebar">
+            <div class="logo">CryptoDash</div>
+            <nav>
+                <ul>
+                    <li class="active">Overview</li>
+                    <li>Portfolio</li>
+                    <li>Markets</li>
+                    <li>Settings</li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="main-content">
+            <header class="header">
+                <h1>Overview</h1>
+                <div class="user-profile">
+                    <span class="username">John Doe</span>
+                </div>
+            </header>
+
+            <div class="stats-grid">
+                <div class="card">
+                    <h2>Bitcoin (BTC)</h2>
+                    <p class="price" id="btc-price">$65,000</p>
+                    <p class="change positive" id="btc-change">+2.5%</p>
+                </div>
+                <div class="card">
+                    <h2>Ethereum (ETH)</h2>
+                    <p class="price" id="eth-price">$3,500</p>
+                    <p class="change negative" id="eth-change">-1.2%</p>
+                </div>
+                <div class="card">
+                    <h2>Solana (SOL)</h2>
+                    <p class="price" id="sol-price">$150</p>
+                    <p class="change positive" id="sol-change">+5.1%</p>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>Market Trends</h2>
+                <p>A chart would go here (e.g., using a library like Chart.js).</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
